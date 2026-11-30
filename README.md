@@ -30,7 +30,7 @@ Hi, I'm [Braxton Diggs](https://braxtondiggs.com/), a talented Freelance Web & M
 
 📊 **This Week I Spent My Time On:**
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-7903%20hrs%2045%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-7903%20hrs%2054%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-80.91%20million%20lines%20of%20code-blue?style=flat)
 
@@ -71,16 +71,16 @@ Sunday                   5242 commits        ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Typescript               9 hrs 32 mins       ██████████████░░░░░░░░░░░   56.51 % 
-Markdown                 3 hrs 17 mins       █████░░░░░░░░░░░░░░░░░░░░   19.48 % 
-Html                     2 hrs 2 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.02 % 
-Text                     0 hrs 32 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.14 % 
-Python                   0 hrs 25 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   02.49 % 
+Typescript               4 hrs 48 mins       █████████████░░░░░░░░░░░░   50.94 % 
+Markdown                 2 hrs 18 mins       ██████░░░░░░░░░░░░░░░░░░░   24.44 % 
+Html                     0 hrs 38 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.75 % 
+Python                   0 hrs 25 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.46 % 
+Javascript               0 hrs 18 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.19 % 
 
 🔥 Editors: 
-Claude                   10 hrs 59 mins      ████████████████░░░░░░░░░   65.12 % 
-Vs code                  5 hrs 39 mins       ████████░░░░░░░░░░░░░░░░░   33.50 % 
-Figma                    0 hrs 14 mins       ░░░░░░░░░░░░░░░░░░░░░░░░░   01.39 % 
+Claude                   5 hrs 59 mins       ████████████████░░░░░░░░░   63.54 % 
+Vs code                  3 hrs 12 mins       ████████░░░░░░░░░░░░░░░░░   33.98 % 
+Figma                    0 hrs 14 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   02.48 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -96,5 +96,5 @@ Svelte                   1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on Nov 29, 2026 13:39 UTC
+ Last Updated on Nov 30, 2026 15:47 UTC
 <!--END_SECTION:waka-->
