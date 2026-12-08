@@ -30,15 +30,15 @@ Hi, I'm [Braxton Diggs](https://braxtondiggs.com/), a talented Freelance Web & M
 
 📊 **This Week I Spent My Time On:**
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-7935%20hrs%2043%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-7941%20hrs%2023%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-82.45%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-81.00%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 638.8 kB Used in GitHub's Storage 
+> 📦 639.2 kB Used in GitHub's Storage 
  > 
-> 🏆 3,665 Contributions in the Year 2026
+> 🏆 3,674 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -49,21 +49,21 @@ Hi, I'm [Braxton Diggs](https://braxtondiggs.com/), a talented Freelance Web & M
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                9365 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.27 % 
-🌆 Daytime                31507 commits       █████████████░░░░░░░░░░░░   51.38 % 
-🌃 Evening                15362 commits       ██████░░░░░░░░░░░░░░░░░░░   25.05 % 
-🌙 Night                  5084 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.29 % 
+🌞 Morning                9108 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.19 % 
+🌆 Daytime                30844 commits       █████████████░░░░░░░░░░░░   51.46 % 
+🌃 Evening                14961 commits       ██████░░░░░░░░░░░░░░░░░░░   24.96 % 
+🌙 Night                  5029 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.39 % 
 ```
 📅 **I'm Most Productive on Tuesday** 
 
 ```text
-Monday                   10279 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.76 % 
-Tuesday                  11126 commits       █████░░░░░░░░░░░░░░░░░░░░   18.14 % 
-Wednesday                10372 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.92 % 
-Thursday                 10786 commits       ████░░░░░░░░░░░░░░░░░░░░░   17.59 % 
-Friday                   9082 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.81 % 
-Saturday                 4282 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   06.98 % 
-Sunday                   5391 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.79 % 
+Monday                   10046 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.76 % 
+Tuesday                  10897 commits       █████░░░░░░░░░░░░░░░░░░░░   18.18 % 
+Wednesday                10161 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.95 % 
+Thursday                 10583 commits       ████░░░░░░░░░░░░░░░░░░░░░   17.66 % 
+Friday                   8869 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.80 % 
+Saturday                 4143 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   06.91 % 
+Sunday                   5243 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.75 % 
 ```
 
 
@@ -71,16 +71,15 @@ Sunday                   5391 commits        ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Typescript               16 hrs 15 mins      █████████████░░░░░░░░░░░░   51.15 % 
-Markdown                 5 hrs 50 mins       █████░░░░░░░░░░░░░░░░░░░░   18.37 % 
-Javascript               4 hrs 9 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.04 % 
-Html                     2 hrs 6 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.59 % 
-SCSS                     1 hrs 6 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.46 % 
+Typescript               14 hrs 3 mins       ████████████░░░░░░░░░░░░░   47.95 % 
+Markdown                 5 hrs 37 mins       █████░░░░░░░░░░░░░░░░░░░░   19.17 % 
+Javascript               4 hrs 29 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.33 % 
+Html                     2 hrs 3 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.00 % 
+SCSS                     0 hrs 57 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.24 % 
 
 🔥 Editors: 
-Claude                   19 hrs 50 mins      ████████████████░░░░░░░░░   62.41 % 
-Vs code                  11 hrs 43 mins      █████████░░░░░░░░░░░░░░░░   36.88 % 
-Figma                    0 hrs 14 mins       ░░░░░░░░░░░░░░░░░░░░░░░░░   00.72 % 
+Claude                   18 hrs 37 mins      ████████████████░░░░░░░░░   63.56 % 
+Vs code                  10 hrs 41 mins      █████████░░░░░░░░░░░░░░░░   36.44 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -96,5 +95,5 @@ Svelte                   1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on Dec 07, 2026 15:43 UTC
+ Last Updated on Dec 08, 2026 15:44 UTC
 <!--END_SECTION:waka-->
