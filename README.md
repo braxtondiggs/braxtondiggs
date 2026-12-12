@@ -30,7 +30,7 @@ Hi, I'm [Braxton Diggs](https://braxtondiggs.com/), a talented Freelance Web & M
 
 📊 **This Week I Spent My Time On:**
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-7953%20hrs%2031%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-7953%20hrs%2048%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-83.97%20million%20lines%20of%20code-blue?style=flat)
 
@@ -38,7 +38,7 @@ Hi, I'm [Braxton Diggs](https://braxtondiggs.com/), a talented Freelance Web & M
 
 > 📦 640.3 kB Used in GitHub's Storage 
  > 
-> 🏆 3,693 Contributions in the Year 2026
+> 🏆 3,695 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -71,15 +71,15 @@ Sunday                   5539 commits        ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Typescript               12 hrs 37 mins      █████████████░░░░░░░░░░░░   52.15 % 
-Markdown                 3 hrs 48 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.68 % 
-Javascript               3 hrs 39 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.06 % 
-Html                     1 hrs 17 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.33 % 
-Text                     0 hrs 53 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.68 % 
+Typescript               10 hrs 49 mins      █████████████░░░░░░░░░░░░   50.46 % 
+Javascript               3 hrs 51 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.94 % 
+Markdown                 3 hrs 32 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.51 % 
+Text                     0 hrs 45 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.52 % 
+Html                     0 hrs 45 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.48 % 
 
 🔥 Editors: 
-Claude                   15 hrs 37 mins      ████████████████░░░░░░░░░   64.49 % 
-Vs code                  8 hrs 36 mins       █████████░░░░░░░░░░░░░░░░   35.51 % 
+Claude                   14 hrs 10 mins      █████████████████░░░░░░░░   66.13 % 
+Vs code                  7 hrs 15 mins       ████████░░░░░░░░░░░░░░░░░   33.87 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -95,5 +95,5 @@ Svelte                   1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on Dec 11, 2026 21:10 UTC
+ Last Updated on Dec 12, 2026 19:55 UTC
 <!--END_SECTION:waka-->
