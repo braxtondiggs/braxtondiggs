@@ -30,7 +30,7 @@ Hi, I'm [Braxton Diggs](https://braxtondiggs.com/), a talented Freelance Web & M
 
 📊 **This Week I Spent My Time On:**
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-7976%20hrs%200%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-7975%20hrs%2047%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-91.58%20million%20lines%20of%20code-blue?style=flat)
 
@@ -71,15 +71,15 @@ Sunday                   6288 commits        ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Typescript               7 hrs 46 mins       ███████████░░░░░░░░░░░░░░   44.67 % 
-Markdown                 4 hrs 41 mins       ███████░░░░░░░░░░░░░░░░░░   26.89 % 
-Javascript               2 hrs 19 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.31 % 
-Text                     0 hrs 46 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.44 % 
-SCSS                     0 hrs 36 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.43 % 
+Typescript               3 hrs 59 mins       ██████████░░░░░░░░░░░░░░░   38.13 % 
+Markdown                 2 hrs 55 mins       ███████░░░░░░░░░░░░░░░░░░   27.91 % 
+Javascript               1 hrs 55 mins       █████░░░░░░░░░░░░░░░░░░░░   18.36 % 
+SCSS                     0 hrs 36 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.71 % 
+Text                     0 hrs 26 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.18 % 
 
 🔥 Editors: 
-Claude                   12 hrs 43 mins      ██████████████████░░░░░░░   73.03 % 
-Vs code                  4 hrs 42 mins       ███████░░░░░░░░░░░░░░░░░░   26.97 % 
+Claude                   7 hrs 31 mins       ██████████████████░░░░░░░   72.09 % 
+Vs code                  2 hrs 55 mins       ███████░░░░░░░░░░░░░░░░░░   27.91 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -95,5 +95,5 @@ Svelte                   1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on Dec 22, 2026 04:34 UTC
+ Last Updated on Dec 23, 2026 04:34 UTC
 <!--END_SECTION:waka-->
