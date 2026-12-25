@@ -71,15 +71,15 @@ Sunday                   6288 commits        ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Typescript               3 hrs 27 mins       █████████░░░░░░░░░░░░░░░░   36.78 % 
-Markdown                 2 hrs 36 mins       ███████░░░░░░░░░░░░░░░░░░   27.72 % 
-Javascript               1 hrs 53 mins       █████░░░░░░░░░░░░░░░░░░░░   19.99 % 
-SCSS                     0 hrs 36 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.35 % 
-Text                     0 hrs 25 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.50 % 
+Typescript               3 hrs 2 mins        ████████████░░░░░░░░░░░░░   46.79 % 
+Markdown                 2 hrs 18 mins       █████████░░░░░░░░░░░░░░░░   35.33 % 
+Javascript               0 hrs 39 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.95 % 
+Text                     0 hrs 22 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.52 % 
+Unknown                  0 hrs 6 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.59 % 
 
 🔥 Editors: 
-Claude                   6 hrs 35 mins       ██████████████████░░░░░░░   70.19 % 
-Vs code                  2 hrs 48 mins       ███████░░░░░░░░░░░░░░░░░░   29.81 % 
+Claude                   4 hrs 40 mins       ██████████████████░░░░░░░   71.88 % 
+Vs code                  1 hrs 50 mins       ███████░░░░░░░░░░░░░░░░░░   28.12 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -95,5 +95,5 @@ Svelte                   1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on Dec 24, 2026 04:35 UTC
+ Last Updated on Dec 25, 2026 04:35 UTC
 <!--END_SECTION:waka-->
