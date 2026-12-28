@@ -38,7 +38,7 @@ Hi, I'm [Braxton Diggs](https://braxtondiggs.com/), a talented Freelance Web & M
 
 > 📦 642.4 kB Used in GitHub's Storage 
  > 
-> 🏆 3,851 Contributions in the Year 2026
+> 🏆 3,853 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -71,15 +71,15 @@ Sunday                   6288 commits        ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Typescript               2 hrs 53 mins       █████████████░░░░░░░░░░░░   53.87 % 
-Markdown                 1 hrs 57 mins       █████████░░░░░░░░░░░░░░░░   36.46 % 
-Text                     0 hrs 22 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.69 % 
-Unknown                  0 hrs 6 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.92 % 
-Json                     0 hrs 2 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.68 % 
+Typescript               1 hrs 58 mins       █████████████░░░░░░░░░░░░   53.77 % 
+Markdown                 1 hrs 25 mins       ██████████░░░░░░░░░░░░░░░   38.86 % 
+Text                     0 hrs 7 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.26 % 
+Unknown                  0 hrs 6 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.81 % 
+Json                     0 hrs 2 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.75 % 
 
 🔥 Editors: 
-Claude                   3 hrs 46 mins       ██████████████████░░░░░░░   70.27 % 
-Vs code                  1 hrs 36 mins       ███████░░░░░░░░░░░░░░░░░░   29.73 % 
+Claude                   2 hrs 27 mins       █████████████████░░░░░░░░   67.23 % 
+Vs code                  1 hrs 12 mins       ████████░░░░░░░░░░░░░░░░░   32.77 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -95,5 +95,5 @@ Svelte                   1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on Dec 27, 2026 04:37 UTC
+ Last Updated on Dec 28, 2026 04:37 UTC
 <!--END_SECTION:waka-->
